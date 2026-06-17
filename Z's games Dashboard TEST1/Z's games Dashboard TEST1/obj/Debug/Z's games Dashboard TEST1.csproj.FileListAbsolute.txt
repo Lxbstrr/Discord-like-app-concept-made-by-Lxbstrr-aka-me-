@@ -1,0 +1,12 @@
+C:\Users\walid\OneDrive\Desktop\Z's games Dashboard TEST1\Z's games Dashboard TEST1\obj\Debug\Z's games Dashboard TEST1.csproj.AssemblyReference.cache
+C:\Users\walid\OneDrive\Desktop\Z's games Dashboard TEST1\Z's games Dashboard TEST1\obj\Debug\Z_s_games_Dashboard_TEST1.Properties.Resources.resources
+C:\Users\walid\OneDrive\Desktop\Z's games Dashboard TEST1\Z's games Dashboard TEST1\obj\Debug\Z's games Dashboard TEST1.csproj.GenerateResource.cache
+C:\Users\walid\OneDrive\Desktop\Z's games Dashboard TEST1\Z's games Dashboard TEST1\obj\Debug\Z's games Dashboard TEST1.csproj.CoreCompileInputs.cache
+C:\Users\walid\OneDrive\Desktop\Z's games Dashboard TEST1\Z's games Dashboard TEST1\bin\Debug\Z's games Dashboard TEST1.exe.config
+C:\Users\walid\OneDrive\Desktop\Z's games Dashboard TEST1\Z's games Dashboard TEST1\bin\Debug\Z's games Dashboard TEST1.exe
+C:\Users\walid\OneDrive\Desktop\Z's games Dashboard TEST1\Z's games Dashboard TEST1\bin\Debug\Z's games Dashboard TEST1.pdb
+C:\Users\walid\OneDrive\Desktop\Z's games Dashboard TEST1\Z's games Dashboard TEST1\bin\Debug\Newtonsoft.Json.dll
+C:\Users\walid\OneDrive\Desktop\Z's games Dashboard TEST1\Z's games Dashboard TEST1\bin\Debug\Newtonsoft.Json.xml
+C:\Users\walid\OneDrive\Desktop\Z's games Dashboard TEST1\Z's games Dashboard TEST1\obj\Debug\Z's game.174E6667.Up2Date
+C:\Users\walid\OneDrive\Desktop\Z's games Dashboard TEST1\Z's games Dashboard TEST1\obj\Debug\Z's games Dashboard TEST1.exe
+C:\Users\walid\OneDrive\Desktop\Z's games Dashboard TEST1\Z's games Dashboard TEST1\obj\Debug\Z's games Dashboard TEST1.pdb
